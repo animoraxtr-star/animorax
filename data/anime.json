@@ -1,0 +1,211 @@
+[
+  {
+    "_id": "7fe356f0-f3ba-496d-b0f8-595e9bbd1388",
+    "title": "Vinland Saga",
+    "description": "Genç Thorfinn’in hayatı, bir savaşın ortasında paramparça olur. Babasının ölümüne tanık olduktan sonra tek bir amaç edinir: intikam. Ancak bu yol, sandığından çok daha karanlık ve acımasızdır…\n\nVikinglerin kan, savaş ve onurla dolu dünyasında büyüyen Thorfinn, zamanla gerçek düşmanın kim olduğunu sorgulamaya başlar. İntikam mı onu ayakta tutan şey… yoksa yavaş yavaş onu yok eden mi?\n\nSavaş meydanlarında geçen bu hikaye, sadece kılıçların değil, insan ruhunun da en sert şekilde sınandığı bir yolculuktur.\n\n👉 Gerçek savaş bazen dışarıda değil, insanın kendi içinde başlar.",
+    "coverImage": "https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/vinland_saga_anime.png",
+    "bannerImage": "https://images8.alphacoders.com/130/thumb-1920-1304291.png",
+    "videoUrl": "",
+    "genres": [
+      "fantezi",
+      "drama",
+      "macera"
+    ],
+    "categories": [
+      "macera",
+      "fantastik",
+      "fantezi",
+      "drama",
+      "viking",
+      "aksiyon"
+    ],
+    "subtitles": [],
+    "isDubbed": false,
+    "views": 0,
+    "type": "series",
+    "seasons": [
+      {
+        "_id": "47106e12-50ba-4da5-b191-135ecf34c0c6",
+        "title": "Sezon 1",
+        "order": 1,
+        "episodes": [],
+        "ratings": [],
+        "createdAt": "2026-03-25T20:07:56.717Z"
+      }
+    ],
+    "episodes": [],
+    "rating": 0,
+    "createdAt": "2026-03-25T20:07:23.166Z"
+  },
+  {
+    "_id": "b3b23929-84a8-4ad9-a19c-4608a7c199c8",
+    "title": "Your Name",
+    "description": "Tokyo’da yaşayan Taki ve kırsal bir kasabada yaşayan Mitsuha… İkisi de birbirini tanımaz, fakat bir gün uyandıklarında bedenlerinin yer değiştirdiğini fark ederler. Bu garip bağ, zamanla aralarında güçlü bir bağa dönüşür. Ancak her şey göründüğü kadar basit değildir…\n\nGizemli bir şekilde birbirlerine bağlanan bu iki genç, kaderin sandıklarından çok daha karmaşık olduğunu keşfeder. Zaman, mesafe ve gerçeklik bile onların önünde bir engel olabilir. Peki birbirlerini gerçekten bulabilecekler mi… yoksa bu bağ sonsuza kadar kaybolacak mı?",
+    "coverImage": "https://m.media-amazon.com/images/I/81WKiK7TK2L._AC_UF894,1000_QL80_.jpg",
+    "bannerImage": "https://timelinecovers.pro/facebook-cover/download/anime-your-name-kimi-no-na-wa-mitsuha-miyamizu-facebook-cover.jpg",
+    "videoUrl": "",
+    "genres": [
+      "fantezi",
+      "drama",
+      "macera"
+    ],
+    "categories": [
+      "macera",
+      "fantastik",
+      "fantezi",
+      "drama"
+    ],
+    "subtitles": [
+      "tr",
+      "en"
+    ],
+    "isDubbed": true,
+    "rating": 8.4,
+    "views": 0,
+    "type": "movie",
+    "episodes": [],
+    "createdAt": "2026-03-25T14:49:57.483Z"
+  },
+  {
+    "_id": "a8becab3-9f58-4cc8-ab78-647369a6104c",
+    "title": "Jujutsu Kaisen",
+    "description": "Yuji Itadori sıradan bir lise öğrencisiyken, lanetli bir nesneyle karşılaşması hayatını tamamen değiştirir. İnsanların negatif duygularından doğan korkunç lanetli varlıklar gizlice dünyayı tehdit ederken, Yuji kendini bu karanlık dünyanın tam ortasında bulur. Üstelik taşıdığı güç, onu kurtarıcı mı yoksa en büyük tehdit mi yapacak, kimse emin değildir…\n\nArtık Yuji, hem kendi kaderiyle hem de insanlığın karanlık tarafıyla yüzleşmek zorundadır. Güçlendikçe kaybedeceği şeyler artacak… ve her seçim onu geri dönüşü olmayan bir yola sürükleyecek.\n\n👉 Bu dünyada gerçek soru şu: Lanetleri yok etmek mi daha zor, yoksa içindeki karanlığı kontrol etmek mi?",
+    "coverImage": "https://m.media-amazon.com/images/M/MV5BMjBlNTExMDAtMWZjZi00MDc5LWFkMjgtZDU0ZWQ5ODk3YWY5XkEyXkFqcGc@._V1_.jpg",
+    "bannerImage": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=cover,format=auto,quality=85,width=1920/keyart/GRDV0019R-backdrop_wide",
+    "videoUrl": "",
+    "genres": [
+      "Aksiyon",
+      "Doğa Üstü Güç",
+      "Karanlık Fantastik",
+      "Lanetli Ruhlar"
+    ],
+    "categories": [
+      "fantastik"
+    ],
+    "subtitles": [
+      "tr",
+      "en"
+    ],
+    "isDubbed": true,
+    "rating": 8.6,
+    "views": 47,
+    "type": "series",
+    "episodes": [
+      {
+        "_id": "384d7de9-0c33-49a3-b33c-5999b49727c2",
+        "title": "Bölüm 1 - Ryomen Sukuna",
+        "videoFile": "jjk1.mp4",
+        "createdAt": "2026-03-25T15:07:42.289Z"
+      }
+    ],
+    "createdAt": "2026-03-25T14:47:45.771Z",
+    "seasons": [
+      {
+        "_id": "legacy-season",
+        "title": "Sezon 1",
+        "order": 1,
+        "episodes": [
+          {
+            "_id": "a5ad035e-fa3f-4303-a358-8a5d6931e313",
+            "title": "Ryomen Sukuna",
+            "videoFile": "jjk1-01.mp4",
+            "subtitleTracks": [
+              {
+                "language": "Türkçe",
+                "file": "jjk1-01-tr.srt"
+              },
+              {
+                "language": "İngilizce",
+                "file": "jjk1-01-en.srt"
+              },
+              {
+                "language": "Japonca",
+                "file": "jjk1-01-japan.srt"
+              }
+            ],
+            "dubTracks": [
+              {
+                "language": "Türkçe",
+                "file": "Duvet (Slowed Down Version).mp3"
+              }
+            ],
+            "comments": [
+              {
+                "_id": "1c4cf390-ba90-4509-8591-ef71775e0391",
+                "userId": "offline-admin",
+                "username": "bnErenim",
+                "text": "Mükemmel bölüm :P",
+                "createdAt": "2026-03-25T17:17:53.077Z"
+              }
+            ],
+            "createdAt": "2026-03-25T17:15:30.642Z"
+          },
+          {
+            "_id": "04dffebe-9828-4043-9a5e-21afb1b87b63",
+            "title": "Kendim İçin",
+            "videoFile": "jjk1-02.mp4",
+            "subtitleTracks": [],
+            "dubTracks": [],
+            "comments": [],
+            "createdAt": "2026-03-26T15:36:06.057Z"
+          },
+          {
+            "_id": "91b46293-dc0a-4c2e-83a5-eeb2a8a7783e",
+            "title": "Çelik Kız",
+            "videoFile": "jjk1-03.mp4",
+            "subtitleTracks": [
+              {
+                "language": "Türkçe",
+                "file": "jjk1-03.srt"
+              }
+            ],
+            "dubTracks": [
+              {
+                "language": "Türkçe",
+                "file": "jjk1-03.mp3"
+              }
+            ],
+            "comments": [],
+            "createdAt": "2026-03-26T15:49:44.514Z"
+          }
+        ],
+        "ratings": [
+          {
+            "userId": "offline-admin",
+            "username": "bnErenim",
+            "value": 10,
+            "createdAt": "2026-03-25T17:17:42.471Z",
+            "updatedAt": "2026-03-25T19:10:24.406Z"
+          },
+          {
+            "userId": "eae87d54-9843-4c86-897d-ac1caddbbb1f",
+            "username": "kelmahmut.d",
+            "value": 8,
+            "createdAt": "2026-03-25T19:57:22.427Z",
+            "updatedAt": "2026-03-25T19:57:22.427Z"
+          },
+          {
+            "userId": "1778aec2-6f88-4f52-85df-2ce56f7accab",
+            "username": "yanhesap",
+            "value": 8,
+            "createdAt": "2026-03-26T14:44:19.006Z",
+            "updatedAt": "2026-03-26T14:44:19.006Z"
+          }
+        ],
+        "createdAt": "2026-03-25T14:47:45.771Z",
+        "rating": 8.7,
+        "ratingCount": 3
+      },
+      {
+        "_id": "0e611b63-e17a-4774-a1d4-8c7f0775599f",
+        "title": "Sezon 2",
+        "order": 2,
+        "episodes": [],
+        "ratings": [],
+        "createdAt": "2026-03-25T19:10:15.052Z",
+        "rating": 0,
+        "ratingCount": 0
+      }
+    ]
+  }
+]

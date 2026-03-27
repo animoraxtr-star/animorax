@@ -1,0 +1,90 @@
+{
+  "erensvn343434@gmail.com": {
+    "id": "f2cbe9e6-7e95-4444-b1f8-0d4f23a6ae63",
+    "username": "bnErenim",
+    "email": "erensvn343434@gmail.com",
+    "role": "admin",
+    "createdAt": "2026-03-25T14:26:57.165Z",
+    "bio": "ben animeciyim ya .d",
+    "favoriteGenre": "",
+    "isWatchedPublic": true,
+    "preferredLanguage": "tr",
+    "watchedAnime": [
+      {
+        "animeId": "a8becab3-9f58-4cc8-ab78-647369a6104c",
+        "title": "Jujutsu Kaisen",
+        "coverImage": "https://m.media-amazon.com/images/M/MV5BMjBlNTExMDAtMWZjZi00MDc5LWFkMjgtZDU0ZWQ5ODk3YWY5XkEyXkFqcGc@._V1_.jpg",
+        "seasonId": "legacy-season",
+        "seasonTitle": "Sezon 1",
+        "episodeId": "a5ad035e-fa3f-4303-a358-8a5d6931e313",
+        "episodeTitle": "Ryomen Sukuna",
+        "lastWatchedAt": "2026-03-26T19:10:04.539Z"
+      }
+    ]
+  },
+  "kelmahmut.d@gmail.com": {
+    "id": "eae87d54-9843-4c86-897d-ac1caddbbb1f",
+    "username": "kelmahmut.d",
+    "email": "kelmahmut.d@gmail.com",
+    "role": "user",
+    "createdAt": "2026-03-25T19:57:08.408Z",
+    "bio": "",
+    "favoriteGenre": "",
+    "watchedAnime": [
+      {
+        "animeId": "a8becab3-9f58-4cc8-ab78-647369a6104c",
+        "title": "Jujutsu Kaisen",
+        "coverImage": "https://m.media-amazon.com/images/M/MV5BMjBlNTExMDAtMWZjZi00MDc5LWFkMjgtZDU0ZWQ5ODk3YWY5XkEyXkFqcGc@._V1_.jpg",
+        "seasonId": "legacy-season",
+        "seasonTitle": "Sezon 1",
+        "episodeId": "a5ad035e-fa3f-4303-a358-8a5d6931e313",
+        "episodeTitle": "Bölüm 1 - Ryomen Sukuna",
+        "lastWatchedAt": "2026-03-25T19:57:16.474Z"
+      }
+    ]
+  },
+  "jjhjn1pb0w@lnovic.com": {
+    "id": "1778aec2-6f88-4f52-85df-2ce56f7accab",
+    "username": "yanhesap",
+    "email": "jjhjn1pb0w@lnovic.com",
+    "role": "user",
+    "createdAt": "2026-03-26T14:44:11.702Z",
+    "bio": "",
+    "favoriteGenre": "",
+    "watchedAnime": [
+      {
+        "animeId": "a8becab3-9f58-4cc8-ab78-647369a6104c",
+        "title": "Jujutsu Kaisen",
+        "coverImage": "https://m.media-amazon.com/images/M/MV5BMjBlNTExMDAtMWZjZi00MDc5LWFkMjgtZDU0ZWQ5ODk3YWY5XkEyXkFqcGc@._V1_.jpg",
+        "seasonId": "legacy-season",
+        "seasonTitle": "Sezon 1",
+        "episodeId": "a5ad035e-fa3f-4303-a358-8a5d6931e313",
+        "episodeTitle": "Bölüm 1 - Ryomen Sukuna",
+        "lastWatchedAt": "2026-03-26T14:44:11.701Z"
+      }
+    ]
+  },
+  "erenlgs35@gmail.com": {
+    "id": "53916880-0998-4b19-9f41-117cae15f1f3",
+    "username": "gojopandikleyen",
+    "email": "erenlgs35@gmail.com",
+    "role": "user",
+    "createdAt": "2026-03-26T17:56:17.049Z",
+    "bio": "",
+    "favoriteGenre": "",
+    "isWatchedPublic": true,
+    "preferredLanguage": "tr",
+    "watchedAnime": [
+      {
+        "animeId": "a8becab3-9f58-4cc8-ab78-647369a6104c",
+        "title": "Jujutsu Kaisen",
+        "coverImage": "https://m.media-amazon.com/images/M/MV5BMjBlNTExMDAtMWZjZi00MDc5LWFkMjgtZDU0ZWQ5ODk3YWY5XkEyXkFqcGc@._V1_.jpg",
+        "seasonId": "legacy-season",
+        "seasonTitle": "Sezon 1",
+        "episodeId": "a5ad035e-fa3f-4303-a358-8a5d6931e313",
+        "episodeTitle": "Ryomen Sukuna",
+        "lastWatchedAt": "2026-03-26T18:00:29.146Z"
+      }
+    ]
+  }
+}
